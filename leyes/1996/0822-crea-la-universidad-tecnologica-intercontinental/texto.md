@@ -1,0 +1,18 @@
+LEY Nº 822
+
+
+QUE CREA LA UNIVERSIDAD TECNOLOGICA INTERCONTINENTAL
+
+
+EL CONGRESO DE LA NACION PARAGUAYA SANCIONA CON FUERZA DE
+
+LEY:
+
+
+Artículo 1°.- Créase la Universidad Tecnológica Intercontinental, entidad privada que adecuará su funcionamiento a las normas establecidas en la Ley No. 136/93 "De Universidades".
+
+
+Artículo 2°.- Comuníquese al Poder Ejecutivo.
+
+
+Aprobada por la Honorable Cámara de Senadores el veintiún de noviembre del año un mil novecientos noventa y cinco y por la Honorable Cámara de Diputados, sancionándose la Ley, el catorce de diciembre del año un mil novecientos noventa y cinco.
