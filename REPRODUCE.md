@@ -707,3 +707,6 @@ Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
+## Leyes as enacted (`leyes/`)
+
+Source: BACN law pages listed in https://www.bacn.gov.py/sitemap.xml, one commit per law; the in-force day is the law's own clause or, without one, the day after publication (Código Civil art. 1, laws published from 1987).
