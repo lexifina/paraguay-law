@@ -318,3 +318,5 @@ CN · 2 versions, from 1992-06-20 (latest in force: 2011-10-17) · <https://www.
 | Índice de partes, títulos, capítulos y secciones | [indice.md](indice.md) | 0 |  |
 | Preámbulo | [preambulo.md](preambulo.md) | 0 |  |
 | Sanción | [sancion.md](sancion.md) | 0 |  |
+
+`notes.json`: status notes (Disposiciones finales y transitorias 2 and 4 spent by their own fixed dates), with sources.
