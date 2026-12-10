@@ -1,0 +1,21 @@
+{
+  "status": [
+    {
+      "provision": "Disposiciones finales y transitorias, Artículo 2",
+      "state": "spent",
+      "by": "its own terms: the oath before the National Constituent Convention on Saturday 20 June 1992",
+      "date": "1992-06-20",
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/9580/constitucion-de-la-republica-del-paraguay",
+      "basis": "own terms; date confirmed by the provision's own text (a fixed day, 20 June 1992, now past)"
+    },
+    {
+      "provision": "Disposiciones finales y transitorias, Artículo 4",
+      "state": "spent",
+      "by": "its own terms: the next general election, to be held between 15 April and 15 May 1993, with the elected authorities taking office on 1 July 1993 (Congress) and 15 August 1993",
+      "date": "1993-08-15",
+      "source": "https://www.bacn.gov.py/leyes-paraguayas/9580/constitucion-de-la-republica-del-paraguay",
+      "basis": "own terms; date confirmed by the provision's own text (fixed dates in 1993, now past)"
+    }
+  ],
+  "notes": []
+}
