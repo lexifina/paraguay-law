@@ -81,7 +81,7 @@ Cada cambio se atribuye a la ley que lo hizo, con una dirección que no puede ex
 
 Véase [`LICENSE`](LICENSE). Los textos jurídicos son textos oficiales de la República del Paraguay, tal como los publica la BACN; la BACN no indica ninguna licencia para sus páginas, y los textos jurídicos oficiales son públicos. Las aportaciones propias de Lexifina (la ordenación del historial, los mensajes de commit, las tablas y las herramientas) son CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial. Claude Code con Claude Opus 5.5 escribió los scripts, encontró las leyes modificatorias con el buscador de la BACN y las leyó para redactar la tabla de reconstrucción (qué artículo sustituye o deroga cada ley, y cuándo); véase [`REPRODUCE.md`](REPRODUCE.md).
+Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial. An AI model con an AI model escribió los scripts, encontró las leyes modificatorias con el buscador de la BACN y las leyó para redactar la tabla de reconstrucción (qué artículo sustituye o deroga cada ley, y cuándo); véase [`REPRODUCE.md`](REPRODUCE.md).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 
