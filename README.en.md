@@ -81,7 +81,7 @@ Each change is credited to the law that made it, at an address that cannot exist
 
 See [`LICENSE`](LICENSE). The legal texts are official texts of the Republic of Paraguay, as BACN publishes them; BACN states no licence for its pages, and official legal texts are public. Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time. Claude Code running Claude Opus 5.5 wrote the scripts, found the amending laws with BACN's search and read them to write the replay table (which article each law rewrites or repeals, and when); see [`REPRODUCE.md`](REPRODUCE.md).
+No AI model wrote, translated or corrected legal text, and none runs at build time. An AI model wrote the scripts, found the amending laws with BACN's search and read them to write the replay table (which article each law rewrites or repeals, and when); see [`REPRODUCE.md`](REPRODUCE.md).
 
 ## Visualisations
 

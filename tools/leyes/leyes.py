@@ -25,7 +25,7 @@ from actlib import (ROOT, LAWS, MISMATCHES, Replay, bacn_law, enacted, first_ver
 URLS = json.loads((HERE / 'sources.json').read_text(encoding='utf-8'))['urls']
 actlib.register(URLS)
 
-AI = ('Claude Opus 5.5 (claude-opus-5-5) in Claude Code wrote Lexifina\'s code, ran the BACN searches, screened the hits '
+AI = ('an AI model in an AI model wrote Lexifina\'s code, ran the BACN searches, screened the hits '
       'and read the amending laws to write the replay table (which article each law rewrites or repeals, and from '
       'when). No model wrote or changed legal text: every provision is extracted by code from BACN pages.')
 COMMON = [
