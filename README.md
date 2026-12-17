@@ -13,7 +13,7 @@ Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), un
 
 **Qué contiene ahora:** la Constitución de 1992, 8 códigos (entre ellos el Código Civil, el Código Penal y los dos códigos procesales) y 83 leyes, con 384 versiones; seis de las leyes fueron derogadas desde entonces y conservan su historia. La Ley 7593/2025 de protección de datos personales, vigente desde el 28 de noviembre de 2027, está en la rama `futuro`. [`data/versions.json`](data/versions.json) enumera cada norma con sus versiones; [`data/laws.csv`](data/laws.csv) enumera las 336 leyes que nombra el registro.
 
-Cada norma es una carpeta con su nombre (`constitucion/`, `codigo-civil/`, `ley-defensa-consumidor/`), con un archivo por artículo: `codigo-civil/art-0036.md` es el art. 36 del Código Civil (Ley N° 1183/1985). El `README.md` de cada carpeta enumera sus disposiciones, y su `indice.md`, cuando lo tiene, sus encabezados.
+Cada norma es una carpeta con su nombre: la Constitución en `constitucion/`, los códigos en `codigos/` (`codigos/codigo-civil/`) y las demás leyes en `leyes/` (`leyes/ley-defensa-consumidor/`; véase [`STRUCTURE.md`](STRUCTURE.md)), con un archivo por artículo: `codigos/codigo-civil/art-0036.md` es el art. 36 del Código Civil (Ley N° 1183/1985). El `README.md` de cada carpeta enumera sus disposiciones, y su `indice.md`, cuando lo tiene, sus encabezados.
 
 El texto está en español, tal como lo imprime la BACN, la Biblioteca y Archivo Central del Congreso Nacional. Los textos en guaraní y las traducciones no forman parte de este registro.
 
@@ -21,8 +21,8 @@ El texto está en español, tal como lo imprime la BACN, la Biblioteca y Archivo
 
 | Pregunta | Comando |
 | --- | --- |
-| Cada cambio del art. 36 del Código Civil | `git log -p --word-diff -- codigo-civil/art-0036.md` |
-| ¿Qué ley escribió cada párrafo del art. 36? | `git blame codigo-civil/art-0036.md` |
+| Cada cambio del art. 36 del Código Civil | `git log --follow -p --word-diff -- codigos/codigo-civil/art-0036.md` |
+| ¿Qué ley escribió cada párrafo del art. 36? | `git blame codigos/codigo-civil/art-0036.md` |
 | Cada versión del Código Civil, con el día en que entró en vigencia cada una | `git log --author=bacn.invalid --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- codigo-civil` |
 | El art. 36 vigente el 1 de enero de 2003 (mayoría de edad a los 20 años) | `python tools/en_vigor_el.py 2003-01-01 codigo-civil 36` |
 
@@ -40,7 +40,7 @@ Ambos asistentes leen el registro mediante el conector gratuito Global law (MCP,
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add paraguay/national/acts
-python3 tools/law.py show 2026-01-01 paraguay/national/acts/codigo-civil/art-0036.md
+python3 tools/law.py show 2026-01-01 paraguay/national/acts/codigos/codigo-civil/art-0036.md
 ```
 
 Abierto en Claude Code, Cursor, VS Code o Codex, el clon también inicia un servidor MCP local con las mismas herramientas ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

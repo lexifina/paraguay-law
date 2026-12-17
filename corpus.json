@@ -15,7 +15,7 @@
  "record_note": "Publisher: Biblioteca y Archivo Central del Congreso Nacional (BACN).",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "file": "(?:(?:codigos|leyes)/)?([^/]+)/art-0*([0-9]+)\\.md",
   "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
  }
 }
