@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** the Constitution of 1992, 8 codes (among them the Código Civil, the Código Penal and both procedure codes) and 83 laws, with 384 versions; six of the laws have since been repealed and keep their history. Ley 7593/2025 on personal data, in force from 28 November 2027, is on the `futuro` branch. [`data/versions.json`](data/versions.json) lists every act with its versions; [`data/laws.csv`](data/laws.csv) lists the 336 laws the record names.
 
-Each act is a folder named after it (`constitucion/`, `codigo-civil/`, `ley-defensa-consumidor/`), with one file per article: `codigo-civil/art-0036.md` is art. 36 of the Código Civil (Ley N° 1183/1985). Each folder's `README.md` lists its provisions, and its `indice.md`, where it has one, its headings.
+Each act is a folder named after it: the Constitution in `constitucion/`, the codes in `codigos/` (`codigos/codigo-civil/`) and the other laws in `leyes/` (`leyes/ley-defensa-consumidor/`; see [`STRUCTURE.md`](STRUCTURE.md)), with one file per article: `codigos/codigo-civil/art-0036.md` is art. 36 of the Código Civil (Ley N° 1183/1985). Each folder's `README.md` lists its provisions, and its `indice.md`, where it has one, its headings.
 
 The text is in Spanish, as BACN, the Library and Archive of the National Congress, prints it. Text in Guaraní and translations are not part of this record.
 
@@ -21,8 +21,8 @@ The text is in Spanish, as BACN, the Library and Archive of the National Congres
 
 | Question | Command |
 | --- | --- |
-| Every change to art. 36 of the Civil Code | `git log -p --word-diff -- codigo-civil/art-0036.md` |
-| Which law wrote each paragraph of art. 36? | `git blame codigo-civil/art-0036.md` |
+| Every change to art. 36 of the Civil Code | `git log --follow -p --word-diff -- codigos/codigo-civil/art-0036.md` |
+| Which law wrote each paragraph of art. 36? | `git blame codigos/codigo-civil/art-0036.md` |
 | Every version of the Civil Code, with the day each took effect | `git log --author=bacn.invalid --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- codigo-civil` |
 | Art. 36 as in force on 1 January 2003 (majority at 20) | `python tools/en_vigor_el.py 2003-01-01 codigo-civil 36` |
 
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add paraguay/national/acts
-python3 tools/law.py show 2026-01-01 paraguay/national/acts/codigo-civil/art-0036.md
+python3 tools/law.py show 2026-01-01 paraguay/national/acts/codigos/codigo-civil/art-0036.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
