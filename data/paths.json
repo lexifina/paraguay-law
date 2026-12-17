@@ -2,6 +2,16 @@
 "layout": "<kind>/<act id>",
 "since": "2026-12-17",
 "note": "Act folders before the layout move were at the repository root, named by the act id (slug); paths maps each id to its folder. Ids not listed keep their folder (constitucion).",
+"place": [
+[
+"codigo-.+",
+"codigos/\\g<0>"
+],
+[
+"(?:ley|estatuto)-[a-z].*",
+"leyes/\\g<0>"
+]
+],
 "paths": {
 "codigo-aduanero": "codigos/codigo-aduanero",
 "codigo-civil": "codigos/codigo-civil",
